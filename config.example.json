@@ -1,0 +1,22 @@
+{
+  "ssid": "zzuli-student",
+  "username": "你的学号",
+  "password": "你的密码",
+  "carrier_suffix": "@other",
+  "portal_hints": [
+    "10.168.6.10",
+    "172.25.251.2"
+  ],
+  "ac_ip_hint": "10.168.6.9",
+  "only_when_offline": true,
+  "auto_fix_dead_proxy": true,
+  "switch_wifi": true,
+  "watch_interval_sec": 8,
+  "watch_min_relogin_sec": 20,
+  "campus_ip_prefixes": [
+    "10.64.",
+    "10.65.",
+    "10.66.",
+    "10.67."
+  ]
+}

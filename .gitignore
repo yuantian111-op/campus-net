@@ -1,0 +1,18 @@
+# 本机凭据 / 运行数据（不要入库）
+config.json
+learned.json
+logs/
+*.bak-*
+*.log
+
+# 临时探针脚本
+_peek_*.py
+_grab_*.py
+_dump_*.py
+_verify_*.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
